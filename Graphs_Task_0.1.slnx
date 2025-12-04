@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Graphs_Task_0.1/Graphs_Task_0.1.vcxproj" />
+</Solution>
